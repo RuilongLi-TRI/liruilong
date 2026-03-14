@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>OpenClaw vs 腾讯 IMA 对比</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/theme/white.min.css">
+    <style>
+        .reveal h1 { font-size: 2.2em; color: #2c3e50; margin-bottom: 0.5em; }
+        .reveal h2 { font-size: 1.4em; color: #34495e; }
+        .reveal { font-size: 28px; }
+        .comparison-table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        .comparison-table th, .comparison-table td {
+            padding: 15px 20px;
+            text-align: left;
+            border-bottom: 1px solid #ecf0f1;
+        }
+        .comparison-table th {
+            background: #3498db;
+            color: white;
+            font-weight: bold;
+        }
+        .comparison-table th:first-child { background: #95a5a6; }
+        .comparison-table th:nth-child(2) { background: #e74c3c; }
+        .comparison-table th:nth-child(3) { background: #2ecc71; }
+        .comparison-table tr:hover { background: #f8f9fa; }
+        .highlight-red { color: #e74c3c; font-weight: bold; }
+        .highlight-green { color: #27ae60; font-weight: bold; }
+        .tag {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 15px;
+            font-size: 0.8em;
+            margin: 2px;
+        }
+        .tag-open { background: #e74c3c; color: white; }
+        .tag-closed { background: #2ecc71; color: white; }
+        .summary-box {
+            margin-top: 30px;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 10px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+            <section>
+                <h1>OpenClaw vs 腾讯 IMA</h1>
+                <h2>两款主流 AI 智能体产品对比</h2>
+
+                <table class="comparison-table">
+                    <tr>
+                        <th>维度</th>
+                        <th>OpenClaw</th>
+                        <th>腾讯 IMA</th>
+                    </tr>
+                    <tr>
+                        <td><strong>定位</strong></td>
+                        <td>本地 AI 代理/自动化平台</td>
+                        <td>AI 智能工作台/第二大脑</td>
+                    </tr>
+                    <tr>
+                        <td><strong>开源</strong></td>
+                        <td><span class="tag tag-open">开源免费</span> GitHub 24万+ Star</td>
+                        <td><span class="tag tag-closed">闭源商业</span> 腾讯出品</td>
+                    </tr>
+                    <tr>
+                        <td><strong>核心能力</strong></td>
+                        <td>任务自动化执行、多平台集成<br/>(Signal/Telegram/Discord/WhatsApp)</td>
+                        <td>知识管理「搜-读-写」一体<br/>个人/共享知识库</td>
+                    </tr>
+                    <tr>
+                        <td><strong>运行方式</strong></td>
+                        <td><span class="highlight-red">本地部署</span>，需自行配置 LLM</td>
+                        <td><span class="highlight-green">云端服务</span>，开箱即用</td>
+                    </tr>
+                    <tr>
+                        <td><strong>模型支持</strong></td>
+                        <td>Claude / GPT / DeepSeek 等</td>
+                        <td>腾讯混元 + DeepSeek-R1</td>
+                    </tr>
+                    <tr>
+                        <td><strong>适用人群</strong></td>
+                        <td>开发者、技术爱好者、自动化需求者</td>
+                        <td>知识工作者、内容创作者、企业用户</td>
+                    </tr>
+                </table>
+
+                <div class="summary-box">
+                    <strong>一句话总结：</strong>OpenClaw 是「AI 执行者」，帮你自动完成任务；IMA 是「AI 知识库」，帮你管理和创作内容。
+                </div>
+            </section>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.min.js"></script>
+    <script>Reveal.initialize({ hash: true, controls: true, progress: true });</script>
+</body>
+</html>
